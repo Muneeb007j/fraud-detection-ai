@@ -1,0 +1,38 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Data
+data/
+*.csv
+
+# ML models
+*.joblib
+*.pkl
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Data
+data/
+*.csv
+
+# ML models
+*.joblib
+*.pkl
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
