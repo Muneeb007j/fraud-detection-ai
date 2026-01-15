@@ -1,38 +1,20 @@
 # Python
-backend/venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# Data
+# Virtual environments
+venv/
+backend/venv/
+
+# Data files
 data/
 *.csv
 
-# ML models
-*.joblib
+# Models
 *.pkl
-
-# Node
-node_modules/
-
-# OS
-.DS_Store
-Thumbs.db
-# Python
-backend/venv/
-__pycache__/
-*.pyc
-
-# Data
-data/
-*.csv
-
-# ML models
 *.joblib
-*.pkl
 
-# Node
-node_modules/
-
-# OS
+# OS / Editor
 .DS_Store
-Thumbs.db
+.vscode/
